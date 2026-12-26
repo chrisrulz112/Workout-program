@@ -1,4 +1,4 @@
-const CACHE = 'training-v38';
+const CACHE = 'training-v40';
 const ASSETS = ['./', './index.html', './manifest.json', './sw.js'];
 
 self.addEventListener('install', e => {
